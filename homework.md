@@ -77,3 +77,23 @@
 - create PasswordHash using bcrypt.hash & save the user is encrypted password
 - create login API
 - Compare passwords and throw error if email or password is invalid
+
+- install cookie-parse
+- just send a dummy cookie to user
+- create GET/profile API and check if you get the cookie back
+- install jsonwebtoken
+- In login API, After email and password validation, create a JWT token abd send it to user in cookie
+- read the cookie inside your profile API and find the logged in user
+- userAuth middleware
+- add the userAuth middleware in profile API and a new sendConnectionRequest API
+- set the expiry of JWT token and cookies to 7 day
+- create userSchema method to getJWT()
+- create userSchema method to comparepassword(passwordInputByUser)
+
+- Explore Tinder APIs
+- create a list all API you can think of in Dev Tinder
+- Group multiple routes under repective routers
+- Read documentation for express.Router
+- create routes folder for managing auth,profile,request routers
+- create authRouter, profileRouter, requestRouter
+- Import these routers in app.js
