@@ -97,3 +97,19 @@
 - create routes folder for managing auth,profile,request routers
 - create authRouter, profileRouter, requestRouter
 - Import these routers in app.js
+- Create POST /logout API
+- create PATCH /profile/edit
+- Create PATCH /profile/password API - forgot password API
+- make you validate all data in every POST, PATCH
+
+- Create Connection Request Schema
+- Send Connection Request API
+- proper validation of Data
+- Think About All corner cases
+- $or query $and query in mongoose - https://www.mongodb.com/docs/manual/reference/mql/query-predicates/logical/
+- Schema.pre("save") function
+- Read more about indexes in mongodb
+- why do we need index in DB?
+- what is the advantages and disadvantage of creating index
+- Read this artical about compond indexes - https://www.mongodb.com/docs/manual/core/indexes/index-types/index-compound/
+- ALWAYS THINK ABOUT CORNER CASES
